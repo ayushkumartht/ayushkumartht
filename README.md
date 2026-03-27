@@ -1,11 +1,4 @@
-## Hi there 👋
-
-<!--
-**ayushkumartht/ayushkumartht** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...# 💫 About Me:
+# 💫 About Me:
 Goal-oriented: CS Engineering Student IN KIET DEEMED TO BE UNIVERSITY | Passionate about AI & ML | Seeking internship opportunities<br>A little personality: Love clean code, problem-solving, and a good cup of coffee ☕<br>Project-focused: Working on data structures & algorithms and personal web projects 
 
 
@@ -32,11 +25,3 @@ Goal-oriented: CS Engineering Student IN KIET DEEMED TO BE UNIVERSITY | Passiona
 [![](https://visitcount.itsvg.in/api?id=ayushkumartht&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
